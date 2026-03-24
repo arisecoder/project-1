@@ -1,0 +1,49 @@
+.form{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.name{
+  padding-left: 0%;
+ padding-right: 25%;
+ padding-top: 0.5%;
+ padding-bottom: 0.2%;
+ overflow-x: hidden;
+}
+.name::placeholder{
+  /* border: 1px solid red; */
+  color: black;
+  
+}
+.number{
+    padding-left: 0%;
+ padding-right: 25%;
+ padding-top: 0.5%;
+ padding-bottom: 0.2%;
+ overflow-x: hidden;
+}
+.number::placeholder{
+  /* border: 1px solid red; */
+  color: black;
+  
+}
+.email{
+  padding-left: 0%;
+ padding-right: 25%;
+ padding-top: 0.5%;
+ padding-bottom: 0.2%;
+ overflow-x: hidden;
+}
+.email::placeholder{
+  /* border: 1px solid red; */
+  color: black;
+  
+}
+.submit{
+  padding-top: 7px;
+  padding-bottom: 7px;
+  padding-left: 20px;
+  padding-right: 20px;
+
+}

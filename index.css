@@ -1,0 +1,429 @@
+ *{
+    padding: 0px;
+    margin: 0px; 
+ }
+ .order {
+     text-decoration: none;
+     color: black;
+     margin-left: 100px;
+     position: relative;
+     top: 10px;
+     font-weight: 600;
+
+
+ }
+
+ .order:hover {
+     color: red;
+ }
+
+ .rest {
+     text-decoration: none;
+     color: black;
+     position: relative;
+     top: 10px;
+     margin-left: 25px;
+     font-weight: 600;
+
+ }
+
+ .rest:hover {
+     color: red;
+ }
+
+ .drop {
+     text-decoration: none;
+     color: black;
+     font-weight: 600;
+     margin-left: 100px;
+     position: relative;
+     top: 10px;
+
+ }
+
+ .drop:hover {
+     color: red;
+ }
+
+ .dropdown {
+     text-decoration: none;
+     color: black;
+     font-weight: 600;
+ }
+
+ .dropdown:hover {
+     color: red;
+ }
+
+ .video {
+     width: 100%;
+ }
+
+ .main3 {
+     background-color: black;
+     height: 300px;
+ }
+
+ .head {
+     display: flex;
+     justify-content: center;
+     align-items: center;
+     padding-top: 20px;
+ }
+
+ .head1 {
+     color: white;
+     font-weight: 600;
+
+ }
+
+ .head1:hover {
+     color: red;
+     cursor: pointer;
+ }
+
+ .card1 {
+
+     width: 200px;
+ }
+
+ .img1 {
+     width: 100%;
+
+     cursor: pointer;
+ }
+
+ .test {
+     color: white;
+
+     font-weight: 600;
+     padding-left: 65px;
+     cursor: pointer;
+ }
+.test:hover{
+    color: red;
+}
+ .cards {
+     display: grid;
+     grid-template-columns: auto auto auto auto auto auto auto auto auto auto auto auto auto;
+     overflow-y: hidden;
+     scroll-behavior: smooth;
+
+     overflow: auto;
+     scrollbar-width: none;
+     -ms-overflow-style: none;
+
+
+
+ }
+
+ .cards::-webkit-scrollbar {
+     display: none;
+ }
+ .maincard{
+    display: grid;
+    grid-template-columns: auto auto;
+ }
+ .cardmain{
+    background-color: white;
+   height: 600px;
+   width: 100%;
+ }
+.aboutimg{
+   height: 100%;
+   width: 100%; 
+   object-fit: cover;   
+}
+.usss{
+    position: absolute;
+    top: 1450px;
+    font-weight: bold;
+    color: white;
+    cursor:pointer;
+    left: 18%;
+}
+.usss:hover{
+    color: red;
+    transform: scale(50%);
+}
+.ussss{
+     position: absolute;
+    top: 1450px;
+    left: 52%;
+    font-weight: bold;
+    color: white;
+    cursor: pointer;
+      text-decoration:2px solid underline ;
+}
+.ussss:hover{
+    color: red;
+    transform: scale(50%);
+    text-decoration:2px solid underline ;
+    text-decoration-color: white;
+}
+@media  screen and (min-width:0px) and (max-width:574px) {
+    .maincard{
+     display:  block;
+     flex-direction: column;
+    }
+    .cardmain{
+        display: block;
+         flex-direction: column;    
+    }
+    .aboutimg{
+       width: 100%;
+      height: 100%;
+      
+    }  
+    .usss{
+        position: absolute;
+        top: 900px;
+    } 
+    .ussss{
+       
+        color: black;
+    }
+}
+@media  screen and (min-width:575px) and (max-width:768px) {
+    .maincard{
+        display: block;
+        flex-direction: column;
+    }
+    .usss{
+    position: absolute;
+    top: 1200px;
+    }
+    .ussss{
+     position: absolute;
+     top: 1700px;
+     left: 120px;
+    }
+}
+@media screen and (min-width:769px) and (max-width:992px) {
+    .maincard{
+        display: block;
+        flex-direction: column;
+    }
+    .usss{
+      position: absolute;
+      top: 1200px;
+    }
+    .ussss{
+     position: absolute;
+      top: 1700px;
+      left: 150px;
+    }
+}
+@media screen and (min-width:993px) and (max-width:1200px) {
+    .maincard{
+        display: block;
+        flex-direction: column;
+    }
+    .usss{
+      position: absolute;
+      top: 1200px;
+    }
+    .ussss{
+     position: absolute;
+      top: 2100px;
+      left: 150px;
+    }
+}
+@media screen and (min-width:1201px) and (max-width:1400px) {
+     .maincard{
+        display: block;
+        flex-direction: column;
+    }
+  
+    .ussss{
+     position: absolute;
+      top: 2000px;
+      left: 400px;
+    } 
+}
+
+.footlogo{
+    width: 70px;
+}
+.mainfooter1{
+    display: grid;
+    grid-template-columns: auto auto auto auto;
+    height: auto;
+}
+.link{
+    text-decoration: none;
+    color: white;
+    font-weight: 600;
+}
+.link:hover{
+    color: red;
+}
+.elo{
+    color: yellow;
+   font-size: 19px;
+}
+.facebook{
+    margin-left: 60px;
+    cursor: pointer;
+    color: white;
+}
+.facebook:hover{
+    color: red;
+}
+.download{
+    font-size: 19px;
+    font-weight: 600;
+    color: white;
+   
+}
+.download1{
+    margin-left: 20px;
+}
+.mainfooter{
+    background-color: black;
+    }
+
+ @media  screen and (min-width:0px) and (max-width:574px) {
+    .footlogo{
+    width: 70px;
+   } 
+.mainfooter{
+    height: 670px;
+}
+.foot{
+      display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+.links{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+   
+}
+.mainfooter1{
+    display: flex;
+  justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+.elo{
+    font-size: medium;
+    margin-top: 20px;
+}
+.facebook{
+    margin-top: 20px;
+}
+.link2{
+  display: flex;
+ /* grid-template-rows: auto auto auto auto;  */
+  justify-content: center;
+  align-items: center;
+
+}
+.tiktok{
+    display: none;
+}
+.clo{
+    display: none;
+}
+} 
+@media   screen and (min-width:575px) and (max-width:768px) {
+      .footlogo{
+    width: 90px;
+   } 
+  .foot{
+      display: flex;
+    align-items: center;
+    
+    flex-direction: column;
+}
+.foot{
+      display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+.links{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+   
+}
+.mainfooter1{
+    display: flex;
+  justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+.elo{
+    font-size: large;
+    margin-top: 20px;
+}
+.facebook{
+    margin-top: 20px;
+}
+.link2{
+  display: flex;
+ /* grid-template-rows: auto auto auto auto;  */
+  justify-content: center;
+  align-items: center;
+
+}
+.tiktok{
+    display: none;
+}
+.clo{
+ display: none;
+}
+}
+@media screen and (min-width:769px) and (max-width:992px) {
+     .footlogo{
+    width: 90px;
+   } 
+  .foot{
+      display: flex;
+    align-items: center;
+    
+    flex-direction: column;
+}
+.foot{
+      display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+.links{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+   
+}
+.mainfooter1{
+    display: flex;
+  justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+.elo{
+    font-size: large;
+    margin-top: 20px;
+}
+.facebook{
+    margin-top: 20px;
+}
+.link2{
+  display: flex;
+ /* grid-template-rows: auto auto auto auto;  */
+  justify-content: center;
+  align-items: center;
+
+}
+.tiktok{
+    display: none;
+}
+.clo{
+ display: none;
+} 
+}
